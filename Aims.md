@@ -8,7 +8,7 @@ This pattern described in this repo should have the following properties
 
 - **_Pattern_ over _Concept_** -> It falls closer to the pattern end of the spectrum than the concept end (i.e. steps to follow as opposed to abstract concepts). 
 
-- **Jazzy Name** -> It should have a jazzy name which does not contain an **M**, **V** or **C**, even though it will essentially fall within the MVC family. Until I think of something better I will use the name **`Dynamo`** to refer to the stateful-Controller part of my approach. This is basically because its a cool sounding word and it seems like thats a pre-requisite for useful software concepts and open-source projects at present (when this trend becomes passé maybe I will rename something more descriptive like `StatefulController` or something thats currently counter-culture and boring like `GrayPotato™`)
+- **Jazzy Name** -> It should have a jazzy name which does not contain an **M**, **V** or **C**, even though it will essentially fall within the MVC family. Until I think of something better I will use the name **`Dynamo`** to refer to the stateful-Controller (_Controller_ is a term Im using _extremely_ broadly) part of my approach. This is basically because its a cool sounding word and it seems like thats a pre-requisite for useful software concepts and open-source projects at present (when this trend becomes passé maybe I will rename something more descriptive like `StatefulController` or something thats currently counter-culture and boring like `GrayPotato™`)
 
 - **Simple Design** -> It should have a clear separation of concerns.
 
