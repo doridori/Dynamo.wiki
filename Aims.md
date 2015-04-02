@@ -4,11 +4,11 @@ This pattern described in this repo should have the following properties
 
 - **Solves common Android pain points** -> Primarily, enabling you to structure your application to avoid the major troubles of working with asynchronous operations and properly decouple the State of your application from anything approaching a UI.
 
+- **Fully Documented Approach** -> I want to be able to say to fellow devs "I have used approach X explained here" and they know exactly how the code works. Not just a "I have used an MV? approach"
+
 - **_Pattern_ over _Concept_** -> It falls closer to the pattern end of the spectrum than the concept end (i.e. steps to follow as opposed to abstract concepts). 
 
 - **Jazzy Name** -> It should have a jazzy name which does not contain an **M**, **V** or **C**, even though it will essentially fall within the MVC family. Until I think of something better I will use the name **`Dynamo`** to refer to the stateful-Controller part of my approach. This is basically because its a cool sounding word and it seems like thats a pre-requisite for useful software concepts and open-source projects at present (when this trend becomes passé maybe I will rename something more descriptive like `StatefulController` or something thats currently counter-culture and boring like `GrayPotato™`)
-
-- **Fully Documented Approach** -> I want to be able to say to fellow devs "I have used approach X explained here" and they know exactly how the code works.
 
 - **Simple Design** -> It should have a clear separation of concerns.
 
