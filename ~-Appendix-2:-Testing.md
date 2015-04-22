@@ -5,4 +5,4 @@ While these are great and much needed tools we can simplify matters somewhat by 
 1. Testing the binding between our UI and Dynamo - we can mock out our `dynamos` out here if needed and the tests become a lot simpler whereas before these would've really been more like integration tests touching more areas of our codebase.
 2. Smoke tests - you may have a set of tests to work on your happy path through your whole application.
 
-Also see the note on _Testing headless-UI classes_ in the _View_ section of [[3. Thoughts on Design & State]]
+Also see the _Note on headless-UI classes_ in the _View_ section of [[3. Thoughts on Design & State]]
