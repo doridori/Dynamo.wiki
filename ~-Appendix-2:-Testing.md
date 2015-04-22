@@ -1,1 +1,8 @@
-https://github.com/doridori/Dynamo/wiki/3.-Thoughts-on-Design-&-State
+One of the benefits of using this decoupled approach is that it makes our core app processes easier to test. Automated testing is a real asset to our dev cycle, but a common issue we have as Android developers is that automating UI testing has historically been quite painful. Common approaches people use are `Roboelectric`, `Robotium` and more recently `Espresso`, which are great additions to this area. 
+
+While these are great and much needed tools we can simplify matters somewhat by allowing the core functions of our app to be interacted with while bypassing the UI. Whereas the default architecture of the `GodActivity` didn't leave much scope for doing this and forcing many tests to be end-to-end and UI driven (as the code was pretty tightly coupled) now we can write test code against our `Dynamos` directly and bypass much of the UI driven aspect. UI testing still has a place (but a smaller one), for the following cases:
+
+1. Testing the binding between our UI and Dynamo - we can mock out our `dynamos` out here if needed and the tests become a lot simpler whereas before these would've really been more like integration tests touching more areas of our codebase.
+2. Smoke tests - you may have a set of tests to work on your happy path through your whole application.
+
+Also see the note on _Testing headless-UI classes_ in the _View_ section of [[3. Thoughts on Design & State]]
