@@ -25,9 +25,10 @@ public interface Visitor
 4) Create a base `State` interface like so
 
 ```java
-/**
- * Visitor pattern - For internal states
- */
+//==================================================================//
+// States
+//==================================================================//
+
 abstract class BaseState extends StateMachine.State
 {
     public abstract void accept(MyTaskVisitor visitor);
@@ -37,9 +38,6 @@ abstract class BaseState extends StateMachine.State
 5) Create your base `State` skeletons
 
 ```java
-    //==================================================================//
-    // States
-    //==================================================================//
 
     public class Started extends MyTaskState
     {
