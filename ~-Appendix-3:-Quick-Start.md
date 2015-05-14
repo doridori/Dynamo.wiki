@@ -15,6 +15,13 @@ public interface Visitor
 }
 ```
 
+4) Allow the `Dynamo` to be visited
+```java
+    public void visitCurrentState(Visitor visitor)
+    {
+        getStateMachine().getCurrentState().accept(visitor);
+    }
+```
 4) Create a base `State` interface like so
 
 ```java
