@@ -39,7 +39,7 @@ abstract class BaseState extends StateMachine.State
 
 ```java
 
-    public class Started extends MyTaskState
+    public class Started extends BaseState
     {
 
         @Override
