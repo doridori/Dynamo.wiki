@@ -62,4 +62,17 @@ abstract class BaseState extends StateMachine.State
         myTaskDynamo.visit(this);
     }
 ```
+
+8) Attach your `Observer` and get the current `State` (This example is using a `View` lifecycle method)
+
+```java
+    @Override
+    protected void onAttachedToWindow()
+    {
+        super.onAttachedToWindow();
+        mExampleDynamo.addObserver(this);
+        //get current state
+        mExampleDynamo.visit(this);
+    }
+```
 8) Make sure to detach your `Observers` at the appropriate time!
