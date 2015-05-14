@@ -1,0 +1,47 @@
+WIP
+
+Once you have an understanding of how Dynamo works this is a quick start list of design tasks.
+
+1. Create a blank `Dynamo` extending class for the functionality you are implementing.
+2. Think about what `State`s can be encountered for this.
+3. List these states inside an inner Visitor interface like so.
+
+```
+public interface MyTaskVisitor
+{
+    public void onState(Started state);
+    public void onState(Failed state);
+    public void onState(Complete state);
+}
+```
+
+4. Create a base `State` interface like so
+
+```
+/**
+ * Visitor pattern - For internal states
+ */
+abstract class MyTaskState extends StateMachine.State
+{
+    public abstract void accept(MyTaskVisitor visitor);
+}
+```
+
+5. Create your base `State` skeltons
+
+```
+    //==================================================================//
+    // States
+    //==================================================================//
+
+    public class Started extends MyTaskState
+    {
+
+        @Override
+        public void accept(MyTaskVisitor visitor)
+        {
+            visitor.onState(this);
+        }
+    }
+...
+```
