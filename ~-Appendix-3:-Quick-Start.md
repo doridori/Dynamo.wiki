@@ -1,6 +1,4 @@
-_WIP_
-
-Once you have an understanding of how Dynamo works this is a quick start list of design tasks.
+Once you have an understanding of how Dynamo works this is a quick start list of design tasks. More detail for each is found in the rest of the Wiki.
 
 1) Create a blank `Dynamo` extending class for the functionality you are implementing.
 
