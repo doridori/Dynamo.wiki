@@ -3,7 +3,9 @@ WIP
 Once you have an understanding of how Dynamo works this is a quick start list of design tasks.
 
 1) Create a blank `Dynamo` extending class for the functionality you are implementing.
+
 2) Think about what `State`s can be encountered for this.
+
 3) List these states inside an inner Visitor interface like so.
 
 ```
