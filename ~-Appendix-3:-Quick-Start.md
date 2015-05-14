@@ -8,7 +8,7 @@ Once you have an understanding of how Dynamo works this is a quick start list of
 
 3) List these states inside an inner Visitor interface like so.
 
-```
+```java
 public interface MyTaskVisitor
 {
     public void onState(Started state);
@@ -19,7 +19,7 @@ public interface MyTaskVisitor
 
 4) Create a base `State` interface like so
 
-```
+```java
 /**
  * Visitor pattern - For internal states
  */
@@ -31,7 +31,7 @@ abstract class MyTaskState extends StateMachine.State
 
 5) Create your base `State` skeletons
 
-```
+```java
     //==================================================================//
     // States
     //==================================================================//
