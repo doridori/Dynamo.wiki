@@ -21,7 +21,7 @@ public interface MyTaskVisitor
 /**
  * Visitor pattern - For internal states
  */
-abstract class MyTaskState extends StateMachine.State
+abstract class BaseState extends StateMachine.State
 {
     public abstract void accept(MyTaskVisitor visitor);
 }
