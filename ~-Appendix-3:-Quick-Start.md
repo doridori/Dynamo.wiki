@@ -52,4 +52,11 @@ abstract class MyTaskState extends StateMachine.State
 
 7) `Observe` your `Dynamo` from your view (and call `YourDynamo.visit(this)` inside the callback) and start it off!
 
+```java
+    @Override
+    public void update(Observable observable, Object data)
+    {
+        myTaskDynamo.visit(this);
+    }
+```
 8) Make sure to detach your `Observers` at the appropriate time!
