@@ -50,6 +50,6 @@ abstract class MyTaskState extends StateMachine.State
 
 6) Your view should grab an instance of your `Dynamo` in a way that fits your app requirements (i.e. new(), injected, DynamoHolder, etc).
 
-7) `Observe` your dynamo and start it off!
+7) `Observe` your `Dynamo` from your view (and call `YourDynamo.visit(this)` inside the callback) and start it off!
 
 8) Make sure to detach your `Observers` at the appropriate time!
