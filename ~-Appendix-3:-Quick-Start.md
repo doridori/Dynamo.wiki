@@ -7,7 +7,7 @@ Once you have an understanding of how Dynamo works this is a quick start list of
 3) List these states inside an inner Visitor interface like so.
 
 ```java
-public interface MyTaskVisitor
+public interface Visitor
 {
     public void onState(Started state);
     public void onState(Failed state);
