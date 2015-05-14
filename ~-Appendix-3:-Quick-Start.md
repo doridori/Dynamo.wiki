@@ -75,4 +75,4 @@ abstract class BaseState extends StateMachine.State
         mExampleDynamo.visit(this);
     }
 ```
-9) Make sure to detach your `Observers` at the appropriate time!
+9) Make sure to detach your `Observers` in the corresponding lifecycle method!
