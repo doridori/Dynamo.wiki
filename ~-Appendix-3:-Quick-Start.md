@@ -48,7 +48,7 @@ abstract class MyTaskState extends StateMachine.State
 ...
 ```
 
-6) Grab an instance of your `Dynamo` in a way that fits your app requirements (i.e. new(), injected, DynamoHolder, etc).
+6) Your view should grab an instance of your `Dynamo` in a way that fits your app requirements (i.e. new(), injected, DynamoHolder, etc).
 
 7) `Observe` your dynamo and start it off!
 
