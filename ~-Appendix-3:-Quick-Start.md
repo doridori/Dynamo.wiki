@@ -31,7 +31,7 @@ public interface Visitor
 
 abstract class BaseState extends StateMachine.State
 {
-    public abstract void accept(MyTaskVisitor visitor);
+    public abstract void accept(Visitor visitor);
 }
 ```
 
