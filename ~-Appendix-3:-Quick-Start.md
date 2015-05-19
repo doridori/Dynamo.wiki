@@ -43,7 +43,7 @@ abstract class BaseState extends StateMachine.State
     {
 
         @Override
-        public void accept(MyTaskVisitor visitor)
+        public void accept(Visitor visitor)
         {
             visitor.onState(this);
         }
