@@ -22,4 +22,8 @@ Similarly, delegating widget interactions to a Presenter is used in some flavour
 
 These two things have to be tested, adding an extra layer of delegation does not make testing easier to be but instead adds an extra layer of integration tests and results in a bigger Presenter - neither of which I desire!
 
-outside of the interesting stuff that happens behind those user actions, which can be tested anyway,  I feel it can easily introduce an extra layer of testing instead._
+outside of the interesting stuff that happens behind those user actions, which can be tested anyway,  I feel it can easily introduce an extra layer of testing instead.
+
+#Conclusion
+
+I think its fine to allow your view implementation to keep its direct View properties and interaction logic to itself as separating this does not make meaningful testing easier IMHO!
