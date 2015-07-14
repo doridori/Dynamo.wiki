@@ -1,6 +1,6 @@
 #What do I mean by a headless UI Presenter?
 
-As discussed [elsewhere](http://doridori.github.io/Android-Architecture-MV%3F/#sthash.zML9taBl.dpbs) MVP is an ambiguous term, some of which propose a style of Presenter that holds all direct View properties and delegate methods for View interactions. Think a Views visibility state or a View.onClick() method.
+As discussed [elsewhere](http://doridori.github.io/Android-Architecture-MV%3F/) MVP is an ambiguous term, some of which propose a style of Presenter that holds all direct View properties and delegate methods for View interactions. Think a Views visibility state or a View.onClick() method.
 
 #I don`t like it!
 
