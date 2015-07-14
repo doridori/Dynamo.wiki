@@ -1,6 +1,20 @@
-_**Note on headless-UI classes**: Some patterns/approaches will abstract the `View`s properties and pull it into a separate presentation state (headless-UI) class, which contains stuff like direct mappings to the ui components state (i.e. this button is enabled, this text field currently contains this text). I will be avoiding this approach as then I would need to potentially mess around with two way data-binding (think MvvM) which will add extra complexity. I would consider going this route maybe if I wanted to use some X-platform solution and codify the UI requirements in the X-platform codebase, else I don't see much point at present. Some argue its easier to test the UI as you can effectively test the headless-UI, but then you would still need to test the mapping between the UI and headless-UI so again, I don't see much advantage here atm. 
+#What do I mean by a headless UI Presenter?
 
-Similarly, delegating widget interactions to a Presenter is used in some flavours of proposed Android MVP solutions (As discussed [elsewhere](http://doridori.github.io/Android-Architecture-MV%3F/#sthash.zML9taBl.dpbs) MVP is an ambiguous term) with methods replicating the exact views actions (as well as properties mentioned in the above paragraph). For example `MyPresenter.someButtonIsPressed()`, with the idea that it reduces testing as you don`t have to spin up an android View hierarchy as you can instrument the Presenter class directly. To me this seems a bit of a red herring as I find the two interesting things to test are:
+As discussed [elsewhere](http://doridori.github.io/Android-Architecture-MV%3F/#sthash.zML9taBl.dpbs) MVP is an ambiguous term, some of which propose a style of Presenter that holds all direct View properties and delegate methods for View interactions. Think a Views visibility state or a View.onClick() method.
+
+#I don`t like it!
+
+I do not like this approach for the reasons outlines below. I prefer that the Presenter / Controller / Dynamo / whatever instead is State based and allows the view classes to work out how to show themselves based upon that state and what intention is meant by user interaction with a View (so trivially the Dynamo would have a `.loadMoreData()` method as opposed to a `loadMoreDataButtonPressed()`). This frees the view classes to implement the UI however it wants while the middle layer is only concerned with the State of the application.
+
+#"But its easier for testing!"
+
+##...with View properties
+
+Some patterns/approaches will abstract the `View`s properties and pull it into a separate presentation state (headless-UI) class, which contains stuff like direct mappings to the ui components state (i.e. this button is enabled, this text field currently contains this text). I will be avoiding this approach as then I would need to potentially mess around with two way data-binding (think MvvM) which will add extra complexity. I would consider going this route maybe if I wanted to use some X-platform solution and codify the UI requirements in the X-platform codebase, else I don't see much point at present. Some argue its easier to test the UI as you can effectively test the headless-UI, but then you would still need to test the mapping between the UI and headless-UI so again, I don't see much advantage here atm. 
+
+##...by delegating View interactions
+
+Similarly, delegating widget interactions to a Presenter is used in some flavours of proposed Android MVP solutions  with methods replicating the exact views actions (as well as properties mentioned in the above paragraph). For example `MyPresenter.someButtonIsPressed()`, with the idea that it reduces testing as you don`t have to spin up an android View hierarchy as you can instrument the Presenter class directly. To me this seems a bit of a red herring as I find the two interesting things to test are:
 
 1. The stuff that happens after the view press, such as a network load, which can be tested without using this Presenter approach i.e. clicking on a button causes something to load - that something can already be tested without delegating the widget interaction to your Presenter.
 
