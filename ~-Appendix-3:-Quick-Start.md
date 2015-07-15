@@ -77,4 +77,4 @@ abstract class BaseState extends StateMachine.State
 ```
 9) Make sure to detach your `Observers` in the corresponding lifecycle method!
 
-10) Start your `Dynamo`!
+10) Start your `Dynamo` (if its not already started)!
