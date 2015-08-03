@@ -63,7 +63,7 @@ abstract class BaseState extends StateMachine.State
     }
 ```
 
-8) Attach your `Observer` and get the current `State` (This example is using a `View` lifecycle method)
+8) Attach your `Observer` and get the current `State` (This example is using a `View` lifecycle method as opposed to an `Activity` or `Fragment`)
 
 ```java
     @Override
@@ -76,5 +76,14 @@ abstract class BaseState extends StateMachine.State
     }
 ```
 9) Make sure to detach your `Observers` in the corresponding lifecycle method!
+
+```java
+    @Override
+    protected void onDetachedFromWindow()
+    {
+        super.onDetachedFromWindow();
+        mExampleDynamo.deleteObserver(this);
+    }
+```
 
 10) Start your `Dynamo` (if its not already started)!
