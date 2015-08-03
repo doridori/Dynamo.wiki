@@ -53,7 +53,7 @@ abstract class BaseState extends StateMachine.State
 
 6) Your view should grab an instance of your `Dynamo` in a way that fits your app requirements (i.e. new(), injected, DynamoHolder, etc).
 
-7) Implement `Observer` inside your view implementation
+7) Implement `Observer` inside your view implementation *
 
 ```java
     @Override
@@ -63,7 +63,7 @@ abstract class BaseState extends StateMachine.State
     }
 ```
 
-8) Attach your `Observer` and get the current `State` (This example is using a `View` lifecycle method as opposed to an `Activity` or `Fragment`)
+8) Attach your `Observer` and get the current `State` (This example is using a `View` lifecycle method as opposed to an `Activity` or `Fragment`) *
 
 ```java
     @Override
@@ -75,7 +75,7 @@ abstract class BaseState extends StateMachine.State
         mExampleDynamo.visit(this);
     }
 ```
-9) Make sure to detach your `Observers` in the corresponding lifecycle method!
+9) Make sure to detach your `Observers` in the corresponding lifecycle method! *
 
 ```java
     @Override
@@ -87,3 +87,5 @@ abstract class BaseState extends StateMachine.State
 ```
 
 10) Start your `Dynamo` (if its not already started)!
+
+_* can move these into a `View` base class if desired and call the `Dynamo` methods on a passed in `Dynamo` instance_
