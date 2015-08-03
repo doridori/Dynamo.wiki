@@ -86,6 +86,6 @@ abstract class BaseState extends StateMachine.State
     }
 ```
 
-10) Start your `Dynamo` (if its not already started)!
+10) Start your `Dynamo` (if its not already started itself it constructor)
 
 _* can move these into a `View` base class if desired and call the `Dynamo` methods on a passed in `Dynamo` instance_
